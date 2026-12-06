@@ -1,0 +1,24 @@
+================================
+       EVENTFORGE
+   EVENT BUDGET ANALYZER
+================================
+
+Enter available budget: 50000
+Enter venue cost: 15000
+Enter refreshments cost: 10000
+Enter materials cost: 5000
+Enter miscellaneous cost: 3000
+Enter minimum reserve: 5000
+
+======= EVENT REPORT =======
+Available Budget: 50000.0
+Total Expenses: 33000.0
+Remaining Budget: 17000.0
+
+======= RESULT =======
+Recommendation: GO
+Reason: Budget and reserve conditions passed.
+
+Evaluate another event? (yes/no): no
+
+Thank you for using EventForge!
